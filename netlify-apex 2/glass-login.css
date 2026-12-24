@@ -1,0 +1,100 @@
+/* Apex glassmorphism — focused, vertically stacked sign-in layout. */
+.dv-glass-auth.dv-auth-page {
+  --glass-text:#f7faff;
+  --glass-sub:#bbcee9;
+  --glass-border:rgba(220,237,255,.26);
+  min-height:100svh; overflow-x:hidden; overflow-y:auto;
+  padding:clamp(20px,3.2vw,44px) 14px;
+  background:
+    radial-gradient(ellipse 55% 65% at 78% 25%,rgba(47,117,237,.54),transparent 74%),
+    radial-gradient(ellipse 56% 65% at 13% 74%,rgba(22,141,232,.36),transparent 73%),
+    radial-gradient(ellipse 40% 42% at 49% 106%,rgba(78,96,227,.28),transparent 85%),
+    linear-gradient(130deg,#050d21 3%,#091f4b 47%,#050f29 100%);
+  color:var(--glass-text);
+  isolation:isolate;
+  justify-content:center;
+  align-items:center;
+}
+.dv-glass-auth:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background-image:radial-gradient(circle,rgba(200,229,255,.58) 1px,transparent 1.6px),linear-gradient(rgba(130,185,245,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(130,185,245,.055) 1px,transparent 1px);
+  background-size:157px 137px,62px 62px,62px 62px;background-position:28px 10px,0 0,0 0;
+  mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 83%,transparent);opacity:.43}
+.dv-glass-atmosphere{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.dv-glass-atmosphere span{position:absolute;display:block;border-radius:50%;filter:blur(18px)}
+.dv-glass-atmosphere span:nth-child(1){width:290px;height:290px;left:calc(50% - 450px);top:20%;background:rgba(47,114,255,.16)}
+.dv-glass-atmosphere span:nth-child(2){width:230px;height:230px;right:14%;bottom:5%;background:rgba(45,205,255,.11)}
+.dv-glass-atmosphere span:nth-child(3){width:500px;height:500px;left:60%;top:-300px;background:rgba(59,122,255,.11)}
+.dv-glass-auth .dv-exec-auth-layout.dv-glass-layout{
+  display:block; width:min(100%,430px); min-height:0; margin:0 auto;
+  border-radius:26px; overflow:visible;
+  background:rgba(15,37,80,.43);
+  border:1px solid rgba(222,240,255,.33);
+  -webkit-backdrop-filter:blur(28px) saturate(165%);
+  backdrop-filter:blur(28px) saturate(165%);
+  box-shadow:0 32px 95px rgba(0,6,24,.47),inset 0 1px 0 rgba(255,255,255,.15),0 0 90px rgba(31,111,253,.18);
+  position:relative;
+}
+.dv-glass-auth .dv-exec-auth-layout.dv-glass-layout:before{content:"";position:absolute;inset:0 0 auto;height:160px;border-radius:26px 26px 0 0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.08),transparent)}
+.dv-glass-auth .dv-auth-wrap.dv-exec-form-side{
+  width:100%;display:flex;max-width:none;min-width:0;align-items:stretch;justify-content:flex-start;
+  padding:clamp(25px,3vw,37px) clamp(19px,3vw,30px) 20px;
+  background:transparent;
+}
+.dv-glass-auth.dv-premium-auth .dv-auth-card.dv-glass-card{
+  width:100%;background:transparent;border:0;box-shadow:none;padding:0;border-radius:0;text-align:center;
+  color:var(--glass-text);
+}
+.dv-glass-identity{display:flex;flex-direction:column;align-items:center;margin:0 auto 17px}
+.dv-glass-logo{width:68px;height:68px;display:grid;place-items:center;color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:22px;background:linear-gradient(145deg,#58bdff 0%,#2562ec 62%,#244acc 100%);box-shadow:0 12px 30px #050d25a1,0 0 45px #59bfff6b,inset 0 1px 2px #ffffff8f;margin-bottom:13px;position:relative}
+.dv-glass-logo:after{content:"";position:absolute;inset:4px;border-radius:18px;border:1px solid rgba(255,255,255,.23);pointer-events:none}
+.dv-glass-logo svg{width:33px;height:33px;stroke-width:2.2}
+.dv-glass-name{font-family:'Manrope','DM Sans',system-ui,sans-serif;font-size:clamp(23px,3vw,27px);font-weight:800;letter-spacing:-1.3px;line-height:1.2;color:#fff}
+.dv-glass-name span{color:#89d9ff}
+.dv-glass-tagline{margin-top:7px;font-size:9px;letter-spacing:2.3px;font-weight:800;color:#b5d1f1}
+.dv-glass-auth.dv-premium-auth .dv-glass-card h1{font-family:'Manrope',system-ui,sans-serif!important;color:#fff;font-size:clamp(23px,3vw,26px);letter-spacing:-.8px;margin:0 0 4px;line-height:1.25;font-weight:800}
+.dv-glass-auth.dv-premium-auth .dv-glass-card .dv-auth-subtitle{font-size:12.5px;line-height:1.5;color:#c1d5ef;margin:0 auto 18px;max-width:300px}
+.dv-glass-auth .dv-auth-switch{display:flex;margin:0 0 18px;padding:4px;background:rgba(3,15,38,.35);border:1px solid rgba(185,221,255,.18);border-radius:11px}
+.dv-glass-auth .dv-auth-switch button{height:39px;min-height:39px;font-size:12px;color:#c1d5f6;transition:background .2s,color .2s}
+.dv-glass-auth .dv-auth-switch button.is-active{background:linear-gradient(115deg,#3979ff,#419cf7);color:#fff;box-shadow:0 5px 15px #00245d7a}
+.dv-glass-auth .dv-auth-form{display:flex;gap:0;text-align:left}
+.dv-glass-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;border:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+.dv-glass-auth.dv-premium-auth .dv-auth-form .dv-input-wrap{width:100%;height:50px;min-height:50px;margin:0 0 12px;display:flex;gap:12px;align-items:center;background:rgba(2,15,40,.33);border:1px solid rgba(188,215,253,.30);border-radius:11px;box-shadow:inset 0 1px 3px rgba(0,0,0,.18);padding:0 13px}
+.dv-glass-auth.dv-premium-auth .dv-auth-form .dv-input-wrap:focus-within{border-color:#8ad6ff;box-shadow:0 0 0 3px #58b9ff31,0 0 16px #47acff27}
+.dv-glass-auth.dv-premium-auth .dv-auth-form .dv-input-wrap svg{color:#aed1f7;width:18px;height:18px}
+.dv-glass-auth.dv-premium-auth .dv-auth-form .dv-input-wrap input{background:transparent;border:0;box-shadow:none;color:#fff;min-width:0;font-size:13px;font-weight:500}
+.dv-glass-auth.dv-premium-auth .dv-auth-form .dv-input-wrap input::placeholder{color:#abc2dc;opacity:1}
+.dv-glass-auth .dv-password-toggle{color:#c4dafa;border-radius:7px}
+.dv-glass-auth .dv-password-toggle:hover{background:rgba(255,255,255,.13)}
+.dv-glass-auth .dv-auth-check{display:flex;align-items:center;min-height:42px;padding:10px 11px;gap:10px;margin:1px 0 10px;text-align:left;background:rgba(4,17,41,.26);border:1px solid rgba(170,212,255,.17);border-radius:10px;color:#d2e3f8;font-size:11px}
+.dv-glass-auth .dv-auth-check input{accent-color:#3eaaff;width:16px;height:16px;flex:0 0 16px;margin:0}
+.dv-glass-auth .dv-auth-check label{line-height:1.45;min-width:0}
+.dv-glass-auth .dv-text-link{color:#87d6ff;font-size:inherit;text-decoration:underline;text-underline-offset:2px}
+.dv-glass-auth.dv-premium-auth .dv-auth-login{height:49px;min-height:49px;margin:0;border:1px solid #86ccff64;background:linear-gradient(105deg,#235ae8,#399cf5);color:white;border-radius:10px;box-shadow:0 10px 27px #071b5980,0 0 18px #328bfa36;font-size:13.5px}
+.dv-glass-auth.dv-premium-auth .dv-auth-login:hover{background:linear-gradient(105deg,#346bfa,#47b6ff)}
+.dv-glass-auth .dv-glass-access{margin-top:19px;padding:15px 13px;background:rgba(5,22,51,.35);border:1px solid rgba(155,204,255,.29);border-radius:12px;box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.dv-glass-access-head{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;margin:0 0 12px}
+.dv-glass-access-head span{font-size:12px;font-weight:600;color:#e8f4ff}
+.dv-glass-access-head strong{font-size:12px;color:#82d5ff;font-weight:800}
+.dv-glass-auth.dv-premium-auth .dv-auth-get{min-height:44px;background:rgba(97,184,250,.17);border:1px solid rgba(154,219,255,.45);color:#f4faff;border-radius:9px;font-size:12px;box-shadow:none}
+.dv-glass-auth.dv-premium-auth .dv-auth-get:hover{background:rgba(97,184,250,.28)}
+.dv-glass-auth .dv-auth-help{font-size:11px;color:#c3d4e9;margin-top:17px;gap:4px}
+.dv-glass-auth .dv-auth-help a{color:#8bddff;font-size:11px}
+.dv-glass-auth .dv-auth-footer{font-size:9px;color:#b3c9e8;text-align:center;line-height:1.55;margin:15px auto 0;max-width:340px}
+.dv-glass-auth .dv-signup-steps{background:rgba(4,19,44,.3);border:1px solid rgba(190,221,255,.25);margin:1px 0 16px;padding:17px 14px;gap:16px;border-radius:12px}
+.dv-glass-auth .dv-signup-steps>div>span{background:rgba(62,154,255,.29);border:1px solid rgba(140,198,255,.4);color:#d4efff}
+.dv-glass-auth .dv-signup-steps strong{color:#f3faff;font-size:12px}
+.dv-glass-auth .dv-signup-steps small{color:#b9cee7;font-size:11px;line-height:1.6}
+.dv-glass-auth .dv-external-note{color:#bad0e7;font-size:10.5px;text-align:left;margin:12px 0}
+.dv-glass-auth .dv-auth-form .error-message{color:#ffd1d1;font-size:11px;min-height:0;margin:0 0 6px}
+@media(max-width:480px){
+ .dv-glass-auth.dv-auth-page{padding:15px 11px;align-items:center}
+ .dv-glass-auth .dv-exec-auth-layout.dv-glass-layout{max-width:420px;border-radius:23px}
+ .dv-glass-auth .dv-auth-wrap.dv-exec-form-side{padding:25px 20px 18px}
+ .dv-glass-logo{height:61px;width:61px;border-radius:19px;margin-bottom:10px}
+ .dv-glass-logo svg{height:29px;width:29px}
+ .dv-glass-identity{margin-bottom:15px}
+ .dv-glass-auth .dv-glass-card h1{font-size:23px}
+ .dv-glass-auth .dv-glass-access{margin-top:15px}
+}
+@media(max-width:340px){.dv-glass-auth .dv-auth-wrap.dv-exec-form-side{padding:23px 14px 15px}.dv-glass-tagline{letter-spacing:1.5px}.dv-glass-auth .dv-auth-check{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.dv-glass-auth *,.dv-glass-auth *:before,.dv-glass-auth *:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

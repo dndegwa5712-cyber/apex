@@ -1,0 +1,40 @@
+/* Apex login: dark centered card with green login button and blue WhatsApp button. */
+.dv-cyber-auth{background:#0a0d14!important;background-image:none!important}
+.dv-cyber-auth .dv-cyber-showcase{display:none!important}
+.dv-cyber-auth .dv-exec-auth-layout.dv-glass-layout{display:block!important;grid-template-columns:1fr!important;width:min(430px,100%)!important;min-height:0!important;margin:0 auto;background:#111521!important;border:1px solid #232a3b!important;border-radius:16px!important;box-shadow:0 24px 70px rgba(0,0,0,.55)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.dv-cyber-auth .dv-auth-wrap.dv-exec-form-side{min-height:0!important;height:auto!important;padding:30px 28px 26px!important;background:transparent!important}
+.dv-cyber-auth .dv-glass-identity{border-bottom:1px solid #232a3b!important;padding-bottom:18px;margin-bottom:22px}
+.dv-cyber-auth .dv-glass-card h1,.dv-cyber-auth .dv-glass-name{color:#ffffff!important}
+.dv-cyber-auth .dv-glass-name span{color:#4ea8ff!important}
+.dv-cyber-auth .dv-auth-subtitle{color:#9aa4b8!important}
+.dv-cyber-auth .dv-auth-switch{background:#0d1119!important;border:1px solid #232a3b!important}
+.dv-cyber-auth .dv-auth-switch button{color:#9aa4b8!important}
+.dv-cyber-auth .dv-auth-switch button.is-active{background:#1b2233!important;color:#ffffff!important;box-shadow:none!important}
+.dv-cyber-auth .dv-input-wrap{background:#181d2a!important;border:1px solid #2a3144!important;border-radius:10px!important;box-shadow:none!important}
+.dv-cyber-auth .dv-input-wrap:focus-within{border-color:#00e08a!important;box-shadow:0 0 0 3px rgba(0,224,138,.18)!important}
+.dv-cyber-auth .dv-input-wrap input{color:#ffffff!important}
+.dv-cyber-auth .dv-input-wrap input::placeholder{color:#7d879b!important;opacity:1}
+.dv-cyber-auth .dv-input-wrap svg,.dv-cyber-auth .dv-password-toggle{color:#7d879b!important}
+.dv-cyber-auth .dv-auth-check{background:#181d2a!important;border:1px solid #2a3144!important;color:#c3cbdb!important}
+.dv-cyber-auth .dv-text-link,.dv-cyber-auth .dv-auth-help a{color:#4ea8ff!important}
+.dv-cyber-auth .dv-auth-login{background:linear-gradient(90deg,#00ff9c,#00c96a)!important;color:#0a0d14!important;font-weight:800!important;letter-spacing:.6px;text-transform:uppercase;border:0!important;border-radius:10px!important;box-shadow:none!important}
+.dv-cyber-auth .dv-auth-login:hover{background:linear-gradient(90deg,#33ffb0,#19d977)!important}
+.dv-cyber-auth .dv-whatsapp-link{background:linear-gradient(90deg,#00c3ff,#0077ff)!important;color:#ffffff!important;font-weight:800!important;border:0!important;border-radius:10px!important;text-transform:uppercase;letter-spacing:.6px}
+.dv-cyber-auth .dv-glass-access{background:#0d1119!important;border:1px solid #232a3b!important}
+.dv-cyber-auth .dv-glass-access-head span{color:#c3cbdb!important}
+.dv-cyber-auth .dv-glass-access-head strong{color:#4ea8ff!important}
+.dv-cyber-auth .dv-auth-get{background:#181d2a!important;border:1px solid #2a3144!important;color:#ffffff!important}
+.dv-cyber-auth .dv-auth-help{color:#9aa4b8!important}
+.dv-cyber-auth .dv-auth-footer,.dv-cyber-auth .dv-external-note{color:#6f7a8f!important}
+.dv-cyber-auth .error-message{color:#ff6b7a!important}
+.dv-cyber-auth .dv-signup-steps{background:#0d1119!important;border:1px solid #232a3b!important}
+.dv-cyber-auth .dv-signup-steps strong{color:#ffffff!important}
+.dv-cyber-auth .dv-signup-steps small{color:#9aa4b8!important}
+
+/* Page wrapper, matching: body.font-sans.antialiased > div.min-h-screen.bg-gradient-to-b.from-[#0b0d18].to-[#11152b].flex.items-center.justify-center.p-4 */
+body{font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.dv-cyber-auth.dv-auth-page{min-height:100vh!important;background:linear-gradient(to bottom,#0b0d18,#11152b)!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:16px!important;box-sizing:border-box}
+.dv-cyber-auth:before{display:none!important}
+
+/* Dashboard: same font and background as the login page. */
+#dashboard.dv-dashboard{font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"!important;background:linear-gradient(to bottom,#0b0d18,#11152b)!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
